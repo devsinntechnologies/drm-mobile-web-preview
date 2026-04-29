@@ -1,0 +1,17 @@
+{
+  "login": "Login",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  "enter_email": "Enter your email",
+  "enter_password": "Enter your password",
+  "invalid_email_format": "Invalid email format",
+  "password_min_length": "Password must be at least 6 characters",
+  "sign_in_dashboard": "Sign In to Dashboard",
+  "please_fill_all_fields": "Please fill in all fields.",
+  "vendor_erp": "Vendor ERP",
+  "restaurant_retail_management": "Restaurant & Retail Management",
+  "orders": "Orders",
+  "analytics": "Analytics",
+  "teams": "Teams"
+}

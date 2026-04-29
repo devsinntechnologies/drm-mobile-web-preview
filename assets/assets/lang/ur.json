@@ -1,0 +1,17 @@
+{
+  "login": "لاگ ان",
+  "signup": "رجسٹر کریں",
+  "email": "ای میل",
+  "password": "پاس ورڈ",
+  "enter_email": "اپنا ای میل درج کریں",
+  "enter_password": "اپنا پاس ورڈ درج کریں",
+  "invalid_email_format": "ای میل کا فارمیٹ غلط ہے",
+  "password_min_length": "پاس ورڈ کم از کم 6 حروف کا ہونا چاہیے",
+  "sign_in_dashboard": "ڈیش بورڈ میں سائن ان کریں",
+  "please_fill_all_fields": "براہ کرم تمام خانے پُر کریں۔",
+  "vendor_erp": "وینڈر ای آر پی",
+  "restaurant_retail_management": "ریسٹورنٹ اور ریٹیل مینجمنٹ",
+  "orders": "آرڈرز",
+  "analytics": "تجزیات",
+  "teams": "ٹیمیں"
+}
